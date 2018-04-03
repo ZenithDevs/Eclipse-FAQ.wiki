@@ -59,7 +59,7 @@ A: The systems that support saving are GBA, GBC, and GB. The NES does not suppor
 **Q: Eclipse is slow for me. Why is that?**
 A: On devices worse than an iPhone 6s (or comparable), Eclipse will be slow, even if emulators like Delta or RetroArch work fine. Since Eclipse is Web-based and web browsers aren't as powerful as native applications or programs, performance hiccups are to be expected."
 
-**Q: What repos are recommended?** Where can I find repos?**
+**Q: What repos are recommended? Where can I find repos?**
 
 A: A comprehensive list of community-operated repos is available at https://magnetardev.github.io/eclipserepos/.
 
