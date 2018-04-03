@@ -12,6 +12,8 @@
 
 [OpenSkin Editor](https://shuga.co/OpenSkinEditor)
 
+[iGBA to Eclipse Repo (Shim)](https://igbaemu.com/iGBARepoToEclipse.php)
+
 # Social Media
 
 [Subreddit](https://reddit.com/r/EclipseEmu)
