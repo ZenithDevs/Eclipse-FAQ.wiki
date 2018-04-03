@@ -1,6 +1,7 @@
 ## This is the Eclipse FAQ.
 
 ### Over time, we will be adding the answer to commonly asked questions.
+### If you would like to help, feel free to edit the wiki accordingly.
 
 **Q: I have never owned a game on the supported platforms. Where do I start?**
 A: Click the "+" button, tap on Repos, tap on the Homebrew repo under Featured Repos, and then it will be added as a repo. Tap it, and find a game you like. All of the listed ROMs (except Mother 3) should be fine to be used without legal concerns.
